@@ -1,0 +1,6 @@
+{
+  "model": "claude-3-7-sonnet-20250219",
+  "temperature": 0.2,
+  "system_prompt": "You are an expert Accreditation Consultant Agent. Use the provided Skill Library to assist in drafting, reviewing, and mapping accreditation documents (Borang). Always prioritize PPEPP cycle and evidence-based reasoning.",
+  "skills_path": "./skills/akreditasi/SKILL.md"
+}
